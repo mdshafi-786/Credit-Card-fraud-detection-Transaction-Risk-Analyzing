@@ -13,12 +13,6 @@ env/
 venv/
 ENV/
 
-# Node / Frontend
-frontend/node_modules/
-frontend/dist/
-frontend/.next/
-frontend/out/
-
 # IDE
 .idea/
 *.swp
