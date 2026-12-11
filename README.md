@@ -182,6 +182,15 @@ The app opens at http://localhost:8501.
 
 ---
 
-## Team
+## Author
 
-Built by **MOHAMMED SHAFIULLA**.
+<div align="center">
+
+### 🛡️ Built by **MOHAMMED SHAFIULLA**
+
+[![GitHub](https://img.shields.io/badge/GitHub-mdshafi--786-181717?style=for-the-badge&logo=github)](https://github.com/mdshafi-786)
+[![Live App](https://img.shields.io/badge/Streamlit-FraudShield_AI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://credit-card-fraud-sheild-ai.streamlit.app/)
+
+*End-to-end data pipeline, ML modeling, interactive dashboard, and cloud deployment.*
+
+</div>
