@@ -24,7 +24,8 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: -0.3px;
 }
 
-p, span, div, label {
+p, div, label,
+span:not([data-testid="stIconMaterial"]):not([class*="material-symbols"]):not([class*="material-icons"]) {
     color: #cbd5e1;
     font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
 }
