@@ -184,13 +184,4 @@ The app opens at http://localhost:8501.
 
 ## Team
 
-This was a group project built by a team of 6.
-
-| Member | Role |
-| :--- | :--- |
-| SHAURYA | Database & dataset cleaning |
-| DURGA | Model building |
-| NITIN (Team Lead) | Project leadership & backend |
-| RIZWAN | Frontend / dashboard |
-| SHAFI | Model deployment (Streamlit Cloud) |
-| MOULI | Testing & QA |
+Built by **MOHAMMED SHAFIULLA**.
